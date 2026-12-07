@@ -17,8 +17,7 @@ El nivel no incluye gameplay, eventos ni enemigos: solo movimiento por el escena
 ## Contenido destacado
 
 - **Blockout** de pasillos y sala con cubos escalados, recorrible de principio a fin.
-- **Materiales:** `M_Rock` (Starter Content) en toda la estructura y un material propio,
-  `M_Cristal`, emisivo y con nodo Fresnel para marcar las aristas de los cristales.
+- **Materiales:** `M_Rock` (Starter Content) en toda la estructura.
 - **Cristales** descargados de Fab e importados al proyecto.  Los propios cristales emiten la luz que ilumina la cueva.
 - **Niagara:** sistema `NS_Polvo` (plantilla Hanging Particulates), con polvo en suspensión
   de color cian en la sala principal.
